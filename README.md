@@ -14,3 +14,4 @@ Assessing procedural compliance requires connecting legal requirements with evid
 - `01 - rule_extractor`: Uses LLMs to extract procedural requirements and DECLARE constraints from the 2012 Rules of Procedure for expert review.
 - `02 - rule_checker`: Cleans event logs and checks recorded traces against DECLARE constraints, reporting conformance and vacuous satisfaction.
 - `03 - llm_assessment`: Evaluates LLM procedural compliance judgements and rule formalisation, producing results and independent expert-review materials.
+- `04 - domain expert assessment`: Contains domain experts' assessments of the LLM results.
